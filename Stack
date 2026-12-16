@@ -36,5 +36,25 @@ print(stack)
 
 =============================================================================
 
+prices = [100, 80, 60, 70, 60, 75, 85]
+
+stack = []
+result = []
+
+# Write your logic here
+for i in range(len(prices)-1,-1,-1):
+    span = 1
+    for j in range(i-1,-1,-1):
+        
+        if prices[i] >= prices[j]:
+            span = span + 1
+        else:
+            break    
+    result.append(span)
+result.reverse()
+print(result)
+
+=======================================================================================
+
 
 
